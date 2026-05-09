@@ -4,7 +4,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.get("/", (_req, res) => {
-  res.json({ message: "Hello World!" });
+  res.json({ message: "Hello World! V2" });
 });
 
 app.get("/health", (_req, res) => {
