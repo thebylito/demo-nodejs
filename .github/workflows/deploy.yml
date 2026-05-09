@@ -1,0 +1,17 @@
+name: Build App & Deploy
+
+on:
+  release:
+    types: [ published ]
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  deploy:
+    uses: ./.github/workflows/deploy-template.yml
+    with:
+      environment: production
+      image_name: demo-nodejs
+    secrets: inherit
